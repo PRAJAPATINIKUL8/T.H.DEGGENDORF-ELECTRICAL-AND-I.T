@@ -1,0 +1,25 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating-system files and temporary files
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*.log
+
+# Local environment settings and secrets
+.env
+.env.*
+!.env.example
+credentials.json
+secrets.*
+*.pem
+*.key
+*.token
