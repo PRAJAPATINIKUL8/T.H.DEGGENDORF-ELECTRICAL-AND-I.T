@@ -1,12 +1,12 @@
-# Talbot Carpet Simulation Using Fresnel Propagation
+# Lab Project 06 – Talbot Carpet Simulation Using Fresnel Propagation
 
 **Author:** NIKUL PRAJAPATI · TH Deggendorf<br>
 **Course:** Special Topics of Contactless Sensor Systems<br>
-**Lab assignment:** 06
+**Project:** Lab Project 06
 
 ## Introduction and objective
 
-This project simulates the Fresnel propagation of a periodic binary line grating and visualizes its intensity as a Talbot carpet. The lab objective is to replace an example aperture with a regular grating, calculate propagated intensity, and examine the significance of the Talbot distance.
+This project simulates the Fresnel propagation of a periodic binary line grating and visualizes its intensity as a Talbot carpet. The project objective is to replace an example aperture with a regular grating, calculate propagated intensity, and examine the significance of the Talbot distance.
 
 The grating is invariant along the direction of its lines, so a one-dimensional model along the perpendicular direction is sufficient for this simulation.
 
@@ -71,7 +71,7 @@ python -m pip install -r requirements.txt
 jupyter notebook Talbot_Carpet.ipynb
 ```
 
-In VS Code, open this folder, select a Python environment with the listed dependencies, and run all cells in `Talbot_Carpet.ipynb`. The notebook writes the three PNG files into `figures/`; run it from this assignment directory.
+In VS Code, open this folder, select a Python environment with the listed dependencies, and run all cells in `Talbot_Carpet.ipynb`. The notebook writes the three PNG files into `figures/`; run it from this project directory.
 
 ## Conclusion
 
